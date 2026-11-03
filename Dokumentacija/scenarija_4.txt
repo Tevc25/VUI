@@ -1,0 +1,34 @@
+Predpogoj za oba primera uporabe: uporabnik je že prijavljen v aplikacijo Omrežnina+ in je na nadzorni plošči.
+
+
+Primer uporabe 1: Razlaga računa
+
+Naloga za testerja:
+»V meniju odpri Razlago računa, izberi leto 2025 in mesec 08 (avgust) ter preberi, koliko je znašala omrežnina na tem računu.«
+
+Koraki:
+1. Uporabnik v stranskem meniju (sklop »Podatki in razlage«) klikne »Razlaga računa«.
+   1.a Uporabnik na nadzorni plošči v razdelku »Vodnik po strani« klikne kartico »Razlaga računa«.
+   1.b Na mobilni napravi uporabnik najprej odpre meni z ikono ☰ in nato klikne »Razlaga računa«.
+2. Uporabnik v spustnem seznamu »Izberi leto« izbere leto 2025.
+3. Uporabnik v spustnem seznamu »Izberi mesec«, ki se prikaže po izbiri leta, izbere mesec 08 (avgust).
+4. Uporabnik v tabeli poišče vrstico »Omrežnina« in prebere znesek.
+   4.a Uporabnik pri vrstici »Omrežnina« klikne puščico in si ogleda podrobnejšo razlago postavke.
+
+
+Primer uporabe 2: Simulacija porabe in preverjanje prekoračitve moči
+
+Naloga za testerja:
+»V meniju odpri Simulacijo porabe, izberi naprave Sušilni stroj, Bojler in Pečico ter preberi, ali pride do prekoračitve dogovorjene moči in koliko bi znašala kazen.«
+
+Koraki:
+1. Uporabnik v stranskem meniju (sklop »Poraba in omrežnina«) klikne »Simulacija porabe«.
+   1.a Uporabnik na nadzorni plošči v razdelku »Vodnik po strani« klikne kartico »Simulacija porabe«.
+   1.b Uporabnik na strani »Omrežnina« razpre razdelek »Priporočilo za nižje stroške« in klikne povezavo »simulacija porabe«.
+   1.c Na mobilni napravi uporabnik najprej odpre meni z ikono ☰ in nato klikne »Simulacija porabe«.
+2. Uporabnik klikne gumb »Sušilni stroj (4.00 kW)«.
+3. Uporabnik klikne gumb »Bojler (3.50 kW)«.
+4. Uporabnik klikne gumb »Pečica (2.00 kW)«.
+   (Vrstni red izbire naprav ni pomemben.)
+5. Aplikacija sama prikaže »Rezultat simulacije«. Uporabnik prebere vrstico »Status« (PREKORAČITEV ali V REDU) in znesek kazni v vrstici »Zaradi takšne moči boste plačali po 15 minutah kazen …«.
+   5.a Uporabnik prekoračitev razbere iz grafa, ki primerja dogovorjeno moč in porabo.
