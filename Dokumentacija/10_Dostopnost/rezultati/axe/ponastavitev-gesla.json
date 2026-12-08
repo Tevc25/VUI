@@ -1,0 +1,149 @@
+{
+ "url": "/auth/reset-password",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast-enhanced",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aaa",
+    "wcag146",
+    "ACT"
+   ],
+   "help": "Elements must meet enhanced color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": "p",
+     "html": "<p class=\"text-red-600 text-center\">Povezava za ponastavitev gesla ni veljavna.</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.72 (foreground color: #e02424, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Page should contain a level-one heading",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Page must have a level-one heading"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": ".relative",
+     "html": "<div class=\"relative overflow-hidden h-screen\" style=\"background: linear-gradient(45deg, rgba(238, 119, 82, 0.2), rgba(231, 60, 126, 0.2), rgba(35, 166, 213, 0.2), rgba(35, 213, 171, 0.2)) 0% 0% / 400",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-hidden-body",
+  "avoid-inline-spacing",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "empty-heading",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "meta-viewport-large",
+  "meta-viewport",
+  "region"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    0
+   ],
+   [
+    "nav",
+    0
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H2: Ponastavitev gesla"
+  ],
+  "images": [],
+  "svgs": 0,
+  "svgsHidden": 0,
+  "buttons": [],
+  "clickableDivs": 0,
+  "links": [],
+  "controls": [],
+  "tables": [],
+  "lists": 0,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": null
+}

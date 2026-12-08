@@ -3,6 +3,7 @@ import { Outlet } from "react-router";
 import ScrollToTop from 'src/components/shared/ScrollToTop';
 import Sidebar from './sidebar/Sidebar';
 import Header from './header/Header';
+import SusButton from 'src/components/shared/SusButton';
 
 
 
@@ -34,6 +35,7 @@ const FullLayout: FC = () => {
         </div>
       </div>
     </div>
+    <SusButton />
       </>
   );
 };

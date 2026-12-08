@@ -1,0 +1,173 @@
+[
+ {
+  "element": "Osnovno besedilo (gray-700) na beli",
+  "fg": "#374151",
+  "bg": "#FFFFFF",
+  "ratio": 10.31,
+  "AA": "DA",
+  "AAA": "DA",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Naslovi (gray-900) na beli",
+  "fg": "#111827",
+  "bg": "#FFFFFF",
+  "ratio": 17.74,
+  "AA": "DA",
+  "AAA": "DA",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Podnaslov (gray-600) na ozadju strani",
+  "fg": "#4B5563",
+  "bg": "#F4F7FB",
+  "ratio": 7.03,
+  "AA": "DA",
+  "AAA": "DA",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Pomožno besedilo (gray-500) na beli",
+  "fg": "#6B7280",
+  "bg": "#FFFFFF",
+  "ratio": 4.83,
+  "AA": "DA",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Pomožno besedilo (gray-400) na beli",
+  "fg": "#9CA3AF",
+  "bg": "#FFFFFF",
+  "ratio": 2.54,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Primarna barva #635BFF (besedilo) na beli",
+  "fg": "#635BFF",
+  "bg": "#FFFFFF",
+  "ratio": 4.7,
+  "AA": "DA",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst na primarnem gumbu #635BFF",
+  "fg": "#FFFFFF",
+  "bg": "#635BFF",
+  "ratio": 4.7,
+  "AA": "DA",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Barva »bodytext« #98A4AE na beli",
+  "fg": "#98A4AE",
+  "bg": "#FFFFFF",
+  "ratio": 2.54,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Napaka #FF6692 na beli",
+  "fg": "#FF6692",
+  "bg": "#FFFFFF",
+  "ratio": 2.77,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Rdeča (red-600) na beli",
+  "fg": "#DC2626",
+  "bg": "#FFFFFF",
+  "ratio": 4.83,
+  "AA": "DA",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Zelena (green-600) na beli",
+  "fg": "#16A34A",
+  "bg": "#FFFFFF",
+  "ratio": 3.3,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Vijolična opomba (purple-600) na ozadju strani",
+  "fg": "#9333EA",
+  "bg": "#F4F7FB",
+  "ratio": 5.01,
+  "AA": "DA",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst 10 px na bloku 1 #fa144d",
+  "fg": "#FFFFFF",
+  "bg": "#FA144D",
+  "ratio": 3.98,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst 10 px na bloku 2 #faa63e",
+  "fg": "#FFFFFF",
+  "bg": "#FAA63E",
+  "ratio": 1.98,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst 10 px na bloku 3 #FFD900",
+  "fg": "#FFFFFF",
+  "bg": "#FFD900",
+  "ratio": 1.38,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst 10 px na bloku 4 #2FBE8F",
+  "fg": "#FFFFFF",
+  "bg": "#2FBE8F",
+  "ratio": 2.36,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Bel tekst 10 px na bloku 5 #B8D900",
+  "fg": "#FFFFFF",
+  "bg": "#B8D900",
+  "ratio": 1.62,
+  "AA": "NE",
+  "AAA": "NE",
+  "kriterij": "1.4.3 / 1.4.6"
+ },
+ {
+  "element": "Obroba vnosnega polja #e0e6eb na beli (netekstovni)",
+  "fg": "#E0E6EB",
+  "bg": "#FFFFFF",
+  "ratio": 1.26,
+  "AA": "NE",
+  "AAA": "–",
+  "kriterij": "1.4.11 (≥ 3:1)"
+ },
+ {
+  "element": "Obroba izbirnika gray-300 #D1D5DB na beli (netekstovni)",
+  "fg": "#D1D5DB",
+  "bg": "#FFFFFF",
+  "ratio": 1.47,
+  "AA": "NE",
+  "AAA": "–",
+  "kriterij": "1.4.11 (≥ 3:1)"
+ }
+]

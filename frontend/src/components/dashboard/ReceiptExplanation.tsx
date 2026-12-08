@@ -7,8 +7,9 @@ import {
   ManualInvoice,
 } from "src/index";
 import { auth } from "src/firebase-config";
+import { trackEvent } from "src/utils/abTest";
 
-const explanationTexts: Record<string, string> = {
+export const explanationTexts: Record<string, string> = {
   "Skupni znesek brez DDV": "Vsota vseh postavk na računu pred obračunom DDV, vključno s stroškom energije, omrežnino, prispevki in morebitnimi penali. Predstavlja osnovo za izračun davka in skupnega zneska za plačilo.", 
   "Strošek energije": "Znesek, ki odraža strošek porabljene električne energije v obračunskem obdobju, razdeljen po tarifah (visoka, nizka in posebna tarifa). Cena temelji na dejanski porabi v kilovatnih urah (kWh).",
   "Omrežnina": "Fiksni prispevek za uporabo in vzdrževanje elektroenergetskega omrežja, ki je neodvisen od količine porabljene energije. Omrežnina zagotavlja stabilno delovanje in dostopnost omrežja.",
@@ -71,7 +72,13 @@ const InvoiceTable: React.FC = () => {
 
     setLoading(true);
     getManualInvoice(uid, selectedYear, selectedMonth)
-      .then(setInvoice)
+      .then((inv) => {
+        setInvoice(inv);
+        if (inv) {
+          trackEvent("racun_prikazan");
+          if (selectedYear === "2025" && parseInt(selectedMonth, 10) === 8) trackEvent("naloga1_racun_avgust_2025");
+        }
+      })
       .catch((err) => {
         console.error(err);
         setInvoice(null);

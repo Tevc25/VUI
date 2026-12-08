@@ -1,0 +1,266 @@
+{
+ "url": "/auth/register",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast-enhanced",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aaa",
+    "wcag146",
+    "ACT"
+   ],
+   "help": "Elements must meet enhanced color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": ".transition-all",
+     "html": "<span class=\"flex items-center gap-2 transition-all duration-150 justify-center rounded-md px-4 py-2 text-sm\">Registracija</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #ffffff, background color: #635bff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    },
+    {
+     "target": "a[href$=\"login\"]",
+     "html": "<a class=\"text-primary text-sm font-medium\" href=\"/auth/login\" data-discover=\"true\">Prijava</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #635bff, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Page should contain a level-one heading",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Page must have a level-one heading"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": "h2",
+     "html": "<h2 class=\"text-2xl font-semibold text-dark mb-2\">Imejte nadzor</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".text-md",
+     "html": "<p class=\"text-md text-gray-700\">Omrežnina+ je sodobna platforma za upravljanje porabe električne energije. Namenjena je uporabnikom, ki želijo enostaven nadzor in transparentnost.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mt-4 > div",
+     "html": "<div><h3 class=\"font-medium text-dark\">Sproti obveščeni</h3><p class=\"text-sm text-gray-700\">Vedno imejte jasen vpogled v obračun elektrike in omrežnine.</p></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".items-start.gap-4.flex:nth-child(4) > div",
+     "html": "<div><h3 class=\"font-medium text-dark\">Korak pred prihodnostjo</h3><p class=\"text-sm text-gray-700\">Z Omrežnino+ boste pravočasno pripravljeni na spremembe in se izognili nepotrebnim stroškom.</p></di",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mx-auto",
+     "html": "<div class=\"mx-auto\"><a href=\"/\" data-discover=\"true\"><img alt=\"logo\" class=\"block\" src=\"/assets/logo-BtVpwD5j.png\"></a></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".my-3",
+     "html": "<p class=\"text-sm text-center text-dark my-3\">Registracija v Omrežnina+</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mb-4:nth-child(1)",
+     "html": "<div class=\"mb-4\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mb-4:nth-child(2)",
+     "html": "<div class=\"mb-4\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "label[for=\"password\"]",
+     "html": "<label class=\"text-sm font-semibold text-gray-900 dark:text-white\" data-testid=\"flowbite-label\" for=\"password\">Geslo</label>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".pr-10",
+     "html": "<div class=\"flex form-control form-rounded-xl pr-10\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mb-6",
+     "html": "<div class=\"mb-6\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".text-base",
+     "html": "<div class=\"flex gap-2 text-base text-ld font-medium mt-6 items-center justify-center\"><p>Že imate račun?</p><a class=\"text-primary text-sm font-medium\" href=\"/auth/login\" data-discover=\"true\">Prijava",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "nodes": 6
+  },
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-allowed-role",
+  "aria-hidden-body",
+  "aria-hidden-focus",
+  "avoid-inline-spacing",
+  "button-name",
+  "bypass",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "duplicate-id-aria",
+  "empty-heading",
+  "form-field-multiple-labels",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "identical-links-same-purpose",
+  "image-alt",
+  "image-redundant-alt",
+  "label-title-only",
+  "label",
+  "link-name",
+  "meta-viewport-large",
+  "meta-viewport",
+  "nested-interactive",
+  "region",
+  "target-size"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    0
+   ],
+   [
+    "nav",
+    0
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H2: Imejte nadzor",
+   "H3: Sproti obveščeni",
+   "H3: Korak pred prihodnostjo"
+  ],
+  "images": [
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   }
+  ],
+  "svgs": 4,
+  "svgsHidden": 2,
+  "buttons": [
+   "Registracija"
+  ],
+  "clickableDivs": 0,
+  "links": [
+   "(brez imena) -> /",
+   "Prijava -> /auth/login"
+  ],
+  "controls": [
+   {
+    "tag": "input",
+    "type": "text",
+    "label": "label[for]",
+    "autocomplete": null
+   },
+   {
+    "tag": "input",
+    "type": "text",
+    "label": "label[for]",
+    "autocomplete": null
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "label": "label[for]",
+    "autocomplete": null
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "label": "label[for]",
+    "autocomplete": null
+   }
+  ],
+  "tables": [],
+  "lists": 0,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": null
+}

@@ -4,6 +4,10 @@ import { lazy } from 'react';
 import { Navigate, createBrowserRouter } from 'react-router';
 import Loadable from 'src/layouts/full/shared/loadable/Loadable';
 import ProtectedRoute from './ProtectedRoute';
+import { getVariant } from 'src/utils/abTest';
+
+// A/B test: the original paths render the variant assigned to the user; /racun and /simulacija always show variant B
+const AB = ({ a, b }: { a: JSX.Element; b: JSX.Element }) => (getVariant() === 'B' ? b : a);
 
 /* ***Layouts**** */
 const FullLayout = Loadable(lazy(() => import('../layouts/full/FullLayout')));
@@ -15,11 +19,13 @@ const AboutUs = Loadable(lazy(() => import('../views/dashboards/AboutUs')));
 
 // utilities
 const SimulatePower = Loadable(lazy(() => import('../views/simulation/SimulatePower')));
+const SimulatePowerB = Loadable(lazy(() => import('../views/simulation/SimulatePowerB')));
 const NetworkFee = Loadable(lazy(() => import('../views/simulation/NetworkFee')));
 const UploadData = Loadable(lazy(() => import('../views/forms/UploadDataForm')));
 const UploadPage = Loadable(lazy(() => import('../views/forms/UploadForm')));
 const UploadReciept = Loadable(lazy(() => import('../views/forms/UploadRecieptForm')));
 const ReceiptExplanation = Loadable(lazy(() => import('../views/tables/RecieptExplanationTable')));
+const ReceiptExplanationB = Loadable(lazy(() => import('../views/tables/RecieptExplanationTableB')));
 const MonthlyConsumption = Loadable(lazy(() => import('../views/simulation/MonthlyConsumptionView')));
 const PowerStats = Loadable(lazy(() => import('../views/simulation/PowerStatsView')));
 const DashboardGuide = Loadable(lazy(() => import('../views/dashboards/DashboardGuide')));
@@ -48,13 +54,15 @@ const Router = [
     ),
     children: [
       { path: '/', exact: true, element: <Dashboard /> },
-      { path: '/simulate-power', exact: true, element: <SimulatePower /> },
+      { path: '/simulate-power', exact: true, element: <AB a={<SimulatePower />} b={<SimulatePowerB />} /> },
+      { path: '/simulacija', exact: true, element: <SimulatePowerB /> },
       { path: '/network-fee', exact: true, element: <NetworkFee /> },
       { path: '/profile', exact: true, element: <Profile /> },
       { path: '/upload-data', exact: true, element: <UploadData /> },
       { path: '/upload-invoice', exact: true, element: <UploadPage /> },
       { path: '/upload-reciept', exact: true, element: <UploadReciept /> },
-      { path: '/reciept-explanation', exact: true, element: <ReceiptExplanation /> },
+      { path: '/reciept-explanation', exact: true, element: <AB a={<ReceiptExplanation />} b={<ReceiptExplanationB />} /> },
+      { path: '/racun', exact: true, element: <ReceiptExplanationB /> },
       { path: '/monthly-consumption', exact: true, element: <MonthlyConsumption /> },
       { path: '/power-stats', exact: true, element: <PowerStats /> },
       { path: '/dashboard-guide', exact: true, element: <DashboardGuide /> },

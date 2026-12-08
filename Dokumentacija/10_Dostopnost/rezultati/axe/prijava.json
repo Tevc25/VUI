@@ -1,0 +1,431 @@
+{
+ "url": "/auth/login",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast-enhanced",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aaa",
+    "wcag146",
+    "ACT"
+   ],
+   "help": "Elements must meet enhanced color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": "button[type=\"button\"]",
+     "html": "<button type=\"button\" class=\"text-primary text-sm font-medium\">Pozabljeno geslo?</button>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #635bff, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    },
+    {
+     "target": ".transition-all",
+     "html": "<span class=\"flex items-center gap-2 transition-all duration-150 justify-center rounded-md px-4 py-2 text-sm\">Prijava</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #ffffff, background color: #635bff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    },
+    {
+     "target": "a[href$=\"register\"]",
+     "html": "<a class=\"text-primary text-sm font-medium\" href=\"/auth/register\" data-discover=\"true\">Ustvarite račun</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #635bff, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Page should contain a level-one heading",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Page must have a level-one heading"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": "h2",
+     "html": "<h2 class=\"text-2xl font-semibold text-dark mb-2\">Kaj ponujamo?</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".text-md",
+     "html": "<p class=\"text-md text-gray-700\">Omrežnina+ je sodobna platforma za upravljanje porabe električne energije. Namenjena je uporabnikom, ki želijo enostaven nadzor in transparentnost.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mt-4 > div",
+     "html": "<div><h3 class=\"font-medium text-dark\">Imejte nadzor</h3><p class=\"text-sm text-gray-700\">Vedno imejte jasen vpogled v obračun elektrike in omrežnine.</p></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".items-start.gap-4.flex:nth-child(4) > div",
+     "html": "<div><h3 class=\"font-medium text-dark\">Korak pred prihodnostjo</h3><p class=\"text-sm text-gray-700\">Z Omrežnino+ boste pravočasno pripravljeni na spremembe in se izognili nepotrebnim stroškom.</p></di",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mx-auto",
+     "html": "<div class=\"mx-auto\"><a href=\"/\" data-discover=\"true\"><img alt=\"logo\" class=\"block\" src=\"/assets/logo-BtVpwD5j.png\"></a></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".my-3",
+     "html": "<p class=\"text-sm text-center text-dark my-3\">Prijava v Omrežnina+</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mb-4:nth-child(1)",
+     "html": "<div class=\"mb-4\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "label[for=\"password\"]",
+     "html": "<label class=\"text-sm font-semibold text-gray-900 dark:text-white mb-2 block\" data-testid=\"flowbite-label\" for=\"password\">Geslo</label>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".pr-10",
+     "html": "<div class=\"flex pr-10\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".justify-between > .gap-2.items-center.flex",
+     "html": "<div class=\"flex items-center gap-2\"><input class=\"rounded border-2 cursor-pointer text-primary\" id=\"remember\" type=\"checkbox\"><label class=\"text-sm text-gray-900 dark:text-white font-normal cursor-po",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".text-base",
+     "html": "<div class=\"flex gap-2 text-base text-ld font-medium mt-6 items-center justify-center\"><p>Ste prvič na Omrežnina+?</p><a class=\"text-primary text-sm font-medium\" href=\"/auth/register\" data-discover=\"t",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "nodes": 6
+  },
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-allowed-role",
+  "aria-hidden-body",
+  "aria-hidden-focus",
+  "avoid-inline-spacing",
+  "button-name",
+  "bypass",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "duplicate-id-aria",
+  "empty-heading",
+  "form-field-multiple-labels",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "identical-links-same-purpose",
+  "image-alt",
+  "image-redundant-alt",
+  "label-title-only",
+  "label",
+  "link-name",
+  "meta-viewport-large",
+  "meta-viewport",
+  "nested-interactive",
+  "region",
+  "target-size"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    0
+   ],
+   [
+    "nav",
+    0
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H2: Kaj ponujamo?",
+   "H3: Imejte nadzor",
+   "H3: Korak pred prihodnostjo"
+  ],
+  "images": [
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   }
+  ],
+  "svgs": 4,
+  "svgsHidden": 2,
+  "buttons": [
+   "Pozabljeno geslo?",
+   "Prijava"
+  ],
+  "clickableDivs": 0,
+  "links": [
+   "(brez imena) -> /",
+   "Ustvarite račun -> /auth/register"
+  ],
+  "controls": [
+   {
+    "tag": "input",
+    "type": "text",
+    "label": "label[for]",
+    "autocomplete": null
+   },
+   {
+    "tag": "input",
+    "type": "password",
+    "label": "label[for]",
+    "autocomplete": null
+   },
+   {
+    "tag": "input",
+    "type": "checkbox",
+    "label": "label[for]",
+    "autocomplete": null
+   }
+  ],
+  "tables": [],
+  "lists": 0,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": [
+  {
+   "tag": "a",
+   "text": "/",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "on",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb("
+  },
+  {
+   "tag": "button",
+   "text": "Pozabljeno geslo?",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "button",
+   "text": "Prijava",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "a",
+   "text": "Ustvarite račun",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "iframe",
+   "text": "",
+   "focusRing": false,
+   "outline": "none 3px",
+   "shadow": "none"
+  },
+  null,
+  {
+   "tag": "a",
+   "text": "/",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "on",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb("
+  },
+  {
+   "tag": "button",
+   "text": "Pozabljeno geslo?",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "button",
+   "text": "Prijava",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "a",
+   "text": "Ustvarite račun",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "iframe",
+   "text": "",
+   "focusRing": false,
+   "outline": "none 3px",
+   "shadow": "none"
+  },
+  {
+   "tag": "a",
+   "text": "/",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb("
+  },
+  {
+   "tag": "input",
+   "text": "on",
+   "focusRing": true,
+   "outline": "solid 2px",
+   "shadow": "rgb(255, 255, 255) 0px 0px 0px 2px, rgb("
+  },
+  {
+   "tag": "button",
+   "text": "Pozabljeno geslo?",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "button",
+   "text": "Prijava",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "a",
+   "text": "Ustvarite račun",
+   "focusRing": true,
+   "outline": "auto 1px",
+   "shadow": "none"
+  },
+  {
+   "tag": "iframe",
+   "text": "",
+   "focusRing": false,
+   "outline": "none 3px",
+   "shadow": "none"
+  }
+ ]
+}

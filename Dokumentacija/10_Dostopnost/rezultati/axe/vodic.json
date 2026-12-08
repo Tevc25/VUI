@@ -1,0 +1,517 @@
+{
+ "url": "/dashboard-guide",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "tags": [
+    "cat.aria",
+    "wcag2a",
+    "wcag412",
+    "EN-301-549",
+    "EN-9.4.1.2",
+    "RGAAv4",
+    "RGAA-7.1.1"
+   ],
+   "help": "Elements must only use supported ARIA attributes",
+   "nodes": [
+    {
+     "target": "#«ra»",
+     "html": "<span class=\"h-10 w-10 hover:text-primary hover:bg-lightprimary rounded-full flex justify-center items-center cursor-pointer group-hover/menu:bg-lightprimary group-hover/menu:text-primary\" aria-expand",
+     "summary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+    }
+   ]
+  },
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "tags": [
+    "cat.aria",
+    "best-practice"
+   ],
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "nodes": [
+    {
+     "target": ".z-40",
+     "html": "<div aria-modal=\"true\" aria-describedby=\"drawer-dialog-«rb»\" role=\"dialog\" tabindex=\"-1\" data-testid=\"flowbite-drawer\" class=\"fixed z-40 overflow-y-auto bg-white dark:bg-darkgray p-0 transition-transf",
+     "summary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "nodes": [
+    {
+     "target": ".rtl\\:pe-4",
+     "html": "<nav aria-label=\"Sidebar with multi-level dropdown example\" class=\"h-full w-64 fixed menu-sidebar bg-white dark:bg-darkgray rtl:pe-4 rtl:ps-0\">",
+     "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"]",
+     "html": "<div class=\"simplebar-content-wrapper\" tabindex=\"0\" role=\"region\" aria-label=\"scrollable content\" style=\"height: 100%; overflow: hidden scroll;\">",
+     "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "tags": [
+    "cat.structure",
+    "wcag2a",
+    "wcag131",
+    "EN-301-549",
+    "EN-9.1.3.1",
+    "RGAAv4",
+    "RGAA-9.3.1"
+   ],
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "nodes": [
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul",
+     "html": "<ul data-testid=\"flowbite-sidebar-item-group\" class=\"mt-4 space-y-2 border-t border-ld pt-4 first:mt-0 first:border-t-0 first:pt-0 sidebar-nav sidebar-nav hide-menu\">",
+     "summary": "Fix all of the following:\n  List element has direct children that are not allowed: div"
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul",
+     "html": "<ul data-testid=\"flowbite-sidebar-item-group\" class=\"mt-4 space-y-2 border-t border-ld pt-4 first:mt-0 first:border-t-0 first:pt-0 sidebar-nav sidebar-nav hide-menu\">",
+     "summary": "Fix all of the following:\n  List element has direct children that are not allowed: div"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "tags": [
+    "cat.structure",
+    "wcag2a",
+    "wcag131",
+    "EN-301-549",
+    "EN-9.1.3.1",
+    "RGAAv4",
+    "RGAA-9.3.1"
+   ],
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "nodes": [
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(1) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(4)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(5)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(6)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(4) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(1) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(4)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(5)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(6)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .mt-2.px-5[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(4) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    }
+   ]
+  },
+  {
+   "id": "page-has-heading-one",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Page should contain a level-one heading",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Page must have a level-one heading"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": ".space-y-10 > .space-y-2",
+     "html": "<div class=\"space-y-2\"><h2 class=\"text-2xl\">Vodnik po strani</h2><p class=\"text-gray-600 text-base max-w-2xl\">Spoznaj vse funkcionalnosti portala Omrežnina+ in hitro najdi tisto, kar potrebuješ.</p></",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href=\"/\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Nadzorna plošča</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href=\"/\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Hiter pregled celotnega sistema, najnovejši podatki in hitre povezave.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"simulate-power\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Simulacija porabe</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"simulate-power\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Izberi naprave in preveri, če presegaš dogovorjene moči v posameznih blokih.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"network-fee\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Omrežnina</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"network-fee\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Grafični prikaz časovnih blokov in tarif, razlaga obračunavanja omrežnine.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"monthly-consumption\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Poraba po mesecih</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"monthly-consumption\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Vizualizacija porabe in oddane energije po mesecih in dnevih.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"power-stats\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Statistika moči</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"power-stats\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Pokaže, ali si prekoračil dogovorjene moči in koliko si plačal.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"upload-data\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Naloži podatke</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"upload-data\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Naloži 15-minutne meritve, stanja ali račun za boljši pregled.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"reciept-explanation\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Razlaga računa</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"reciept-explanation\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Podrobna razlaga vsake postavke iz računa za elektriko.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"prediction\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Napoved</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"prediction\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Napoved prekoračitve moči za naslednji mesec na podlagi podatkov in vremena.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"delete-files\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Pregled datotek</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"delete-files\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Pregled vseh naloženih datotek in možnost njihovega izbrisa.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"about-us\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > .text-xl",
+     "html": "<h2 class=\"text-xl font-semibold\">Več o nas</h2>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "a[href$=\"about-us\"] > .rounded-tw.shadow-md.dark\\:shadow-none > .gap-2.p-0.h-full > .p-6.items-start.flex-col > p",
+     "html": "<p class=\"text-gray-600\">Spoznaj našo platformo, kako ti lahko pomaga pri nadzoru porabe elektrike in zakaj smo jo ustvarili.</p>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "aria-valid-attr-value",
+   "nodes": 1
+  },
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-allowed-attr",
+  "aria-allowed-role",
+  "aria-conditional-attr",
+  "aria-deprecated-role",
+  "aria-hidden-body",
+  "aria-hidden-focus",
+  "aria-prohibited-attr",
+  "aria-required-attr",
+  "aria-roles",
+  "aria-valid-attr-value",
+  "aria-valid-attr",
+  "avoid-inline-spacing",
+  "bypass",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "duplicate-id-aria",
+  "empty-heading",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "identical-links-same-purpose",
+  "image-alt",
+  "image-redundant-alt",
+  "label-content-name-mismatch",
+  "landmark-banner-is-top-level",
+  "landmark-no-duplicate-banner",
+  "landmark-unique",
+  "link-name",
+  "meta-viewport-large",
+  "meta-viewport",
+  "nested-interactive",
+  "region",
+  "scrollable-region-focusable",
+  "tabindex",
+  "target-size"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    1
+   ],
+   [
+    "nav",
+    3
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H5: PREGLED",
+   "H5: PORABA IN OMREŽNINA",
+   "H5: PODATKI IN RAZLAGE",
+   "H5: MOJE DATOTEKE",
+   "H5: PREGLED",
+   "H5: PORABA IN OMREŽNINA",
+   "H5: PODATKI IN RAZLAGE",
+   "H5: MOJE DATOTEKE",
+   "H2: Vodnik po strani",
+   "H2: Nadzorna plošča",
+   "H2: Simulacija porabe",
+   "H2: Omrežnina",
+   "H2: Poraba po mesecih",
+   "H2: Statistika moči",
+   "H2: Naloži podatke",
+   "H2: Razlaga računa",
+   "H2: Napoved",
+   "H2: Pregled datotek",
+   "H2: Več o nas"
+  ],
+  "images": [
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   },
+   {
+    "src": "/assets/avatar3-DrgOnrKx.png",
+    "alt": "avatar",
+    "w": "35",
+    "h": "35"
+   },
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   }
+  ],
+  "svgs": 28,
+  "svgsHidden": 28,
+  "buttons": [],
+  "clickableDivs": 0,
+  "links": [
+   "(brez imena) -> /",
+   "Nadzorna plošča -> /",
+   "Simulacija porabe -> /simulate-power",
+   "Omrežnina -> /network-fee",
+   "Poraba po mesecih -> /monthly-consumption",
+   "Statistika moči -> /power-stats",
+   "Napoved -> /prediction",
+   "Naloži podatke -> /upload-data",
+   "Razlaga računa -> /reciept-explanation",
+   "Pregled datotek -> /delete-files",
+   "(brez imena) -> /",
+   "Nadzorna plošča -> /",
+   "Simulacija porabe -> /simulate-power",
+   "Omrežnina -> /network-fee",
+   "Poraba po mesecih -> /monthly-consumption",
+   "Statistika moči -> /power-stats",
+   "Napoved -> /prediction",
+   "Naloži podatke -> /upload-data",
+   "Razlaga računa -> /reciept-explanation",
+   "Pregled datotek -> /delete-files",
+   "Nadzorna plošča\n\nHiter pregled celotnega sistema, najnovejši -> /",
+   "Simulacija porabe\n\nIzberi naprave in preveri, če presegaš do -> /simulate-power",
+   "Omrežnina\n\nGrafični prikaz časovnih blokov in tarif, razlaga -> /network-fee",
+   "Poraba po mesecih\n\nVizualizacija porabe in oddane energije p -> /monthly-consumption",
+   "Statistika moči\n\nPokaže, ali si prekoračil dogovorjene moči  -> /power-stats",
+   "Naloži podatke\n\nNaloži 15-minutne meritve, stanja ali račun  -> /upload-data",
+   "Razlaga računa\n\nPodrobna razlaga vsake postavke iz računa za -> /reciept-explanation",
+   "Napoved\n\nNapoved prekoračitve moči za naslednji mesec na pod -> /prediction",
+   "Pregled datotek\n\nPregled vseh naloženih datotek in možnost n -> /delete-files",
+   "Več o nas\n\nSpoznaj našo platformo, kako ti lahko pomaga pri  -> /about-us"
+  ],
+  "controls": [],
+  "tables": [],
+  "lists": 2,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": null
+}

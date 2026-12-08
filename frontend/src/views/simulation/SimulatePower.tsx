@@ -12,6 +12,7 @@ import {
   getCurrentWorkinGpowerToplotna,
 } from 'src/index';
 import Chart from 'react-apexcharts';
+import { trackEvent } from 'src/utils/abTest';
 import { MdIron } from 'react-icons/md';
 import {
   FaTv,
@@ -164,6 +165,14 @@ export const SimulatePower = () => {
       setOutsideTemp(data?.temp);
     })();
   }, []);
+
+  // A/B test: Clarity events when a simulation result is shown / the test task (3 devices, overrun) is reached
+  useEffect(() => {
+    if (!result) return;
+    trackEvent('simulacija_rezultat');
+    const task = ['Sušilni stroj', 'Bojler', 'Pečica'].every((d) => selectedDevices.includes(d));
+    if (task && result.totalUsedPower > result.agreedPower) trackEvent('naloga2_prekoracitev_prikazana');
+  }, [result]);
 
   function getTotalUsedPowerWithToplotna() {
     if (!result) return 0;

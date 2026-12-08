@@ -1,0 +1,796 @@
+{
+ "url": "/power-stats",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "aria-allowed-attr",
+   "impact": "critical",
+   "tags": [
+    "cat.aria",
+    "wcag2a",
+    "wcag412",
+    "EN-301-549",
+    "EN-9.4.1.2",
+    "RGAAv4",
+    "RGAA-7.1.1"
+   ],
+   "help": "Elements must only use supported ARIA attributes",
+   "nodes": [
+    {
+     "target": "#«ra»",
+     "html": "<span class=\"h-10 w-10 hover:text-primary hover:bg-lightprimary rounded-full flex justify-center items-center cursor-pointer group-hover/menu:bg-lightprimary group-hover/menu:text-primary\" aria-expand",
+     "summary": "Fix all of the following:\n  ARIA attribute is not allowed: aria-expanded=\"false\""
+    }
+   ]
+  },
+  {
+   "id": "aria-dialog-name",
+   "impact": "serious",
+   "tags": [
+    "cat.aria",
+    "best-practice"
+   ],
+   "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+   "nodes": [
+    {
+     "target": ".z-40",
+     "html": "<div aria-modal=\"true\" aria-describedby=\"drawer-dialog-«rb»\" role=\"dialog\" tabindex=\"-1\" data-testid=\"flowbite-drawer\" class=\"fixed z-40 overflow-y-auto bg-white dark:bg-darkgray p-0 transition-transf",
+     "summary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast-enhanced",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aaa",
+    "wcag146",
+    "ACT"
+   ],
+   "help": "Elements must meet enhanced color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": "#flowbite-sidebar-item-«r4» > .align-center.gap-3.items-center > .max-w-36.overflow-hidden",
+     "html": "<span class=\"max-w-36 overflow-hidden\">Statistika moči</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #ffffff, background color: #635bff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 7:1"
+    },
+    {
+     "target": ".text-rose-600.p-4.font-semibold",
+     "html": "<div class=\"p-4 text-rose-600 font-semibold\">1.91 €</div>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #e11d48, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aa",
+    "wcag143",
+    "TTv5",
+    "TT13.c",
+    "EN-301-549",
+    "EN-9.1.4.3",
+    "ACT",
+    "RGAAv4",
+    "RGAA-3.2.1"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": ".hidden.sm\\:grid.sm\\:grid-cols-2:nth-child(2) > .p-4:nth-child(1)",
+     "html": "<div class=\"p-4\">36.17 €</div>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".hidden.sm\\:grid.sm\\:grid-cols-2:nth-child(4) > .p-4:nth-child(1)",
+     "html": "<div class=\"p-4\">0.7 kW</div>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".hidden.sm\\:grid.sm\\:grid-cols-2:nth-child(4) > .p-4:nth-child(2)",
+     "html": "<div class=\"p-4\">34.26 €</div>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(1)",
+     "html": "<p><strong>Plačilo ob upoštevanju priporočil:</strong> 34.26 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(1) > strong",
+     "html": "<strong>Plačilo ob upoštevanju priporočil:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(2)",
+     "html": "<p><strong>Možni prihranek:</strong> 1.91 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(2) > strong",
+     "html": "<strong>Možni prihranek:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(3)",
+     "html": "<p><strong>Plačano:</strong> 36.17 € (1.91 € + 34.26 €)</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center > p:nth-child(3) > strong",
+     "html": "<strong>Plačano:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(1)",
+     "html": "<p><strong>Plačilo ob upoštevanju priporočil:</strong> 26.41 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(1) > strong",
+     "html": "<strong>Plačilo ob upoštevanju priporočil:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(2)",
+     "html": "<p><strong>Presežek plačila:</strong> 1.03 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(2) > strong",
+     "html": "<strong>Presežek plačila:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(3)",
+     "html": "<p><strong>Plačali ste:</strong> 27.44 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center > p:nth-child(3) > strong",
+     "html": "<strong>Plačali ste:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(1)",
+     "html": "<p><strong>Plačilo ob upoštevanju priporočil:</strong> 6.47 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(1) > strong",
+     "html": "<strong>Plačilo ob upoštevanju priporočil:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(2)",
+     "html": "<p><strong>Presežek plačila:</strong> 0.83 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(2) > strong",
+     "html": "<strong>Presežek plačila:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(3)",
+     "html": "<p><strong>Plačali ste:</strong> 7.30 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center > p:nth-child(3) > strong",
+     "html": "<strong>Plačali ste:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(1)",
+     "html": "<p><strong>Plačilo ob upoštevanju priporočil:</strong> 1.35 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(1) > strong",
+     "html": "<strong>Plačilo ob upoštevanju priporočil:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(2)",
+     "html": "<p><strong>Presežek plačila:</strong> 0.05 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(2) > strong",
+     "html": "<strong>Presežek plačila:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(3)",
+     "html": "<p><strong>Plačali ste:</strong> 1.40 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center > p:nth-child(3) > strong",
+     "html": "<strong>Plačali ste:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(1)",
+     "html": "<p><strong>Plačilo ob upoštevanju priporočil:</strong> 0.03 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(1) > strong",
+     "html": "<strong>Plačilo ob upoštevanju priporočil:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(2)",
+     "html": "<p><strong>Presežek plačila:</strong> 0.00 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(2) > strong",
+     "html": "<strong>Presežek plačila:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(3)",
+     "html": "<p><strong>Plačali ste:</strong> 0.03 €</p>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center > p:nth-child(3) > strong",
+     "html": "<strong>Plačali ste:</strong>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.54 (foreground color: #98a4ae, background color: #ffffff, font size: 10.5pt (14px), font weight: bold). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  },
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "tags": [
+    "cat.name-role-value",
+    "best-practice"
+   ],
+   "help": "Table header text should not be empty",
+   "nodes": [
+    {
+     "target": ".w-8",
+     "html": "<th class=\"p-4 font-semibold text-center w-8 min-w-[32px]\"></th>",
+     "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Heading levels should only increase by one",
+   "nodes": [
+    {
+     "target": "h4",
+     "html": "<h4 class=\"text-xl font-bold mb-3 text-center\">Primerjava po blokih</h4>",
+     "summary": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "landmark-unique",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+   "nodes": [
+    {
+     "target": ".rtl\\:pe-4",
+     "html": "<nav aria-label=\"Sidebar with multi-level dropdown example\" class=\"h-full w-64 fixed menu-sidebar bg-white dark:bg-darkgray rtl:pe-4 rtl:ps-0\">",
+     "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"]",
+     "html": "<div class=\"simplebar-content-wrapper\" tabindex=\"0\" role=\"region\" aria-label=\"scrollable content\" style=\"height: 100%; overflow: hidden scroll;\">",
+     "summary": "Fix any of the following:\n  The landmark must have a unique aria-label, aria-labelledby, or title to make landmarks distinguishable"
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "impact": "serious",
+   "tags": [
+    "cat.structure",
+    "wcag2a",
+    "wcag131",
+    "EN-301-549",
+    "EN-9.1.3.1",
+    "RGAAv4",
+    "RGAA-9.3.1"
+   ],
+   "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+   "nodes": [
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul",
+     "html": "<ul data-testid=\"flowbite-sidebar-item-group\" class=\"mt-4 space-y-2 border-t border-ld pt-4 first:mt-0 first:border-t-0 first:pt-0 sidebar-nav sidebar-nav hide-menu\">",
+     "summary": "Fix all of the following:\n  List element has direct children that are not allowed: div"
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul",
+     "html": "<ul data-testid=\"flowbite-sidebar-item-group\" class=\"mt-4 space-y-2 border-t border-ld pt-4 first:mt-0 first:border-t-0 first:pt-0 sidebar-nav sidebar-nav hide-menu\">",
+     "summary": "Fix all of the following:\n  List element has direct children that are not allowed: div"
+    }
+   ]
+  },
+  {
+   "id": "listitem",
+   "impact": "serious",
+   "tags": [
+    "cat.structure",
+    "wcag2a",
+    "wcag131",
+    "EN-301-549",
+    "EN-9.1.3.1",
+    "RGAAv4",
+    "RGAA-9.3.1"
+   ],
+   "help": "<li> elements must be contained in a <ul> or <ol>",
+   "nodes": [
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(1) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(4)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(5)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(6)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_230px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(4) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(1) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(4)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(5)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(2) > li:nth-child(6)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(2)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(3) > li:nth-child(3)",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    },
+    {
+     "target": ".h-\\[calc\\(100vh_-_242px\\)\\] > .simplebar-wrapper > .simplebar-mask > .simplebar-offset > .simplebar-content-wrapper[role=\"region\"][aria-label=\"scrollable content\"] > .simplebar-content > .px-5.mt-2[data-testid=\"flowbite-sidebar-items\"] > ul > .caption:nth-child(4) > li",
+     "html": "<li class=\"\">",
+     "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": ".max-w-5xl",
+     "html": "<div class=\"w-full max-w-5xl mx-auto mt-10 px-4\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".sm\\:justify-start",
+     "html": "<div class=\"flex flex-wrap gap-4 justify-center sm:justify-start items-end\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".border-b.sm\\:border-b-0.sm\\:justify-center:nth-child(1) > span:nth-child(1)",
+     "html": "<span>Skupen znesek</span>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".border-b.sm\\:border-b-0.sm\\:justify-center:nth-child(2) > span:nth-child(1)",
+     "html": "<span>Preplačano</span>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".hidden.sm\\:grid.sm\\:grid-cols-2:nth-child(2)",
+     "html": "<div class=\"hidden sm:grid sm:grid-cols-2 text-center\"><div class=\"p-4\">36.17 €</div><div class=\"p-4 text-rose-600 font-semibold\">1.91 €</div></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".sm\\:grid.sm\\:grid-cols-2.bg-blue-500\\/10:nth-child(3) > .sm\\:justify-center.sm\\:p-4.justify-between:nth-child(1) > span:nth-child(1)",
+     "html": "<span>Skupna prekoračitev</span>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".sm\\:grid.sm\\:grid-cols-2.bg-blue-500\\/10:nth-child(3) > .sm\\:justify-center.sm\\:p-4.justify-between:nth-child(2) > span:nth-child(1)",
+     "html": "<span>Plačilo ob upoštevanju priporočil</span>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".hidden.sm\\:grid.sm\\:grid-cols-2:nth-child(4)",
+     "html": "<div class=\"hidden sm:grid sm:grid-cols-2 text-center\"><div class=\"p-4\">0.7 kW</div><div class=\"p-4\">34.26 €</div></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": "h4",
+     "html": "<h4 class=\"text-xl font-bold mb-3 text-center\">Primerjava po blokih</h4>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".overflow-x-auto",
+     "html": "<div class=\"overflow-x-auto rounded-2xl border border-gray-200 bg-white shadow hidden md:block\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".border-blue-200 > span",
+     "html": "<span><b>Blok 5 se ne prikazuje</b>, ker je cena za ta časovni blok praktično vedno 0&nbsp;€. <br>Obračun v bloku 5 (najnižja tarifa) se izvede samo v redkih primerih in ne vpliva na vašo ceno pri dog",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-md > .mb-4",
+     "html": "<h3 class=\"text-center text-lg font-semibold mb-4\">Skupna mesečna poraba</h3>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mt-4.text-sm.text-center",
+     "html": "<div class=\"text-sm mt-4 text-center\"><p><strong>Plačilo ob upoštevanju priporočil:</strong> 34.26 €</p><p><strong>Možni prihranek:</strong> 1.91 €</p><p><strong>Plačano:</strong> 36.17 € (1.91 € + 34",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > h3",
+     "html": "<h3 class=\"text-center font-semibold mb-2 text-lg\">Blok 1</h3>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(1) > .mt-3.text-sm.text-center",
+     "html": "<div class=\"text-sm mt-3 text-center\"><p><strong>Plačilo ob upoštevanju priporočil:</strong> 26.41 €</p><p><strong>Presežek plačila:</strong> 1.03 €</p><p><strong>Plačali ste:</strong> 27.44 €</p></di",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > h3",
+     "html": "<h3 class=\"text-center font-semibold mb-2 text-lg\">Blok 2</h3>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(2) > .mt-3.text-sm.text-center",
+     "html": "<div class=\"text-sm mt-3 text-center\"><p><strong>Plačilo ob upoštevanju priporočil:</strong> 6.47 €</p><p><strong>Presežek plačila:</strong> 0.83 €</p><p><strong>Plačali ste:</strong> 7.30 €</p></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > h3",
+     "html": "<h3 class=\"text-center font-semibold mb-2 text-lg\">Blok 3</h3>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(3) > .mt-3.text-sm.text-center",
+     "html": "<div class=\"text-sm mt-3 text-center\"><p><strong>Plačilo ob upoštevanju priporočil:</strong> 1.35 €</p><p><strong>Presežek plačila:</strong> 0.05 €</p><p><strong>Plačali ste:</strong> 1.40 €</p></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > h3",
+     "html": "<h3 class=\"text-center font-semibold mb-2 text-lg\">Blok 4</h3>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".max-w-xs.flex-col.w-full:nth-child(4) > .mt-3.text-sm.text-center",
+     "html": "<div class=\"text-sm mt-3 text-center\"><p><strong>Plačilo ob upoštevanju priporočil:</strong> 0.03 €</p><p><strong>Presežek plačila:</strong> 0.00 €</p><p><strong>Plačali ste:</strong> 0.03 €</p></div>",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    },
+    {
+     "target": ".mt-6",
+     "html": "<div class=\"mt-6\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  },
+  {
+   "id": "select-name",
+   "impact": "critical",
+   "tags": [
+    "cat.forms",
+    "wcag2a",
+    "wcag412",
+    "section508",
+    "section508.22.n",
+    "TTv5",
+    "TT5.c",
+    "EN-301-549",
+    "EN-9.4.1.2",
+    "ACT",
+    "RGAAv4",
+    "RGAA-11.1.1"
+   ],
+   "help": "Select element must have an accessible name",
+   "nodes": [
+    {
+     "target": "div:nth-child(1) > select",
+     "html": "<select class=\"rounded-lg border border-violet-400 px-3 py-2 bg-white text-sm focus:ring-2 focus:ring-violet-500 focus:outline-none transition min-w-[120px]\"><option value=\"2024\">2024</option></select",
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    },
+    {
+     "target": "div:nth-child(2) > select",
+     "html": "<select class=\"rounded-lg border border-violet-400 px-3 py-2 bg-white text-sm focus:ring-2 focus:ring-violet-500 focus:outline-none transition min-w-[120px]\">",
+     "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Elem"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "aria-valid-attr-value",
+   "nodes": 1
+  },
+  {
+   "id": "color-contrast",
+   "nodes": 9
+  },
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-allowed-attr",
+  "aria-allowed-role",
+  "aria-conditional-attr",
+  "aria-deprecated-role",
+  "aria-hidden-body",
+  "aria-hidden-focus",
+  "aria-prohibited-attr",
+  "aria-required-attr",
+  "aria-roles",
+  "aria-valid-attr-value",
+  "aria-valid-attr",
+  "avoid-inline-spacing",
+  "button-name",
+  "bypass",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "duplicate-id-aria",
+  "empty-heading",
+  "empty-table-header",
+  "form-field-multiple-labels",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "identical-links-same-purpose",
+  "image-alt",
+  "image-redundant-alt",
+  "label-content-name-mismatch",
+  "label-title-only",
+  "landmark-banner-is-top-level",
+  "landmark-no-duplicate-banner",
+  "landmark-unique",
+  "link-name",
+  "meta-viewport-large",
+  "meta-viewport",
+  "nested-interactive",
+  "page-has-heading-one",
+  "region",
+  "scrollable-region-focusable",
+  "tabindex",
+  "table-duplicate-name",
+  "target-size",
+  "td-headers-attr",
+  "th-has-data-cells"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    1
+   ],
+   [
+    "nav",
+    3
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H5: PREGLED",
+   "H5: PORABA IN OMREŽNINA",
+   "H5: PODATKI IN RAZLAGE",
+   "H5: MOJE DATOTEKE",
+   "H5: PREGLED",
+   "H5: PORABA IN OMREŽNINA",
+   "H5: PODATKI IN RAZLAGE",
+   "H5: MOJE DATOTEKE",
+   "H1: Statistika porabe",
+   "H4: Primerjava po blokih",
+   "H3: Skupna mesečna poraba",
+   "H3: Blok 1",
+   "H3: Blok 2",
+   "H3: Blok 3",
+   "H3: Blok 4",
+   "H2: Kaj pomenijo podatki v tabeli?"
+  ],
+  "images": [
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   },
+   {
+    "src": "/assets/avatar3-DrgOnrKx.png",
+    "alt": "avatar",
+    "w": "35",
+    "h": "35"
+   },
+   {
+    "src": "/assets/logo-BtVpwD5j.png",
+    "alt": "logo",
+    "w": null,
+    "h": null
+   }
+  ],
+  "svgs": 26,
+  "svgsHidden": 20,
+  "buttons": [
+   "Kaj pomenijo podatki v tabeli?"
+  ],
+  "clickableDivs": 0,
+  "links": [
+   "(brez imena) -> /",
+   "Nadzorna plošča -> /",
+   "Simulacija porabe -> /simulate-power",
+   "Omrežnina -> /network-fee",
+   "Poraba po mesecih -> /monthly-consumption",
+   "Statistika moči -> /power-stats",
+   "Napoved -> /prediction",
+   "Naloži podatke -> /upload-data",
+   "Razlaga računa -> /reciept-explanation",
+   "Pregled datotek -> /delete-files",
+   "(brez imena) -> /",
+   "Nadzorna plošča -> /",
+   "Simulacija porabe -> /simulate-power",
+   "Omrežnina -> /network-fee",
+   "Poraba po mesecih -> /monthly-consumption",
+   "Statistika moči -> /power-stats",
+   "Napoved -> /prediction",
+   "Naloži podatke -> /upload-data",
+   "Razlaga računa -> /reciept-explanation",
+   "Pregled datotek -> /delete-files"
+  ],
+  "controls": [
+   {
+    "tag": "select",
+    "type": "select-one",
+    "label": null,
+    "autocomplete": null
+   },
+   {
+    "tag": "select",
+    "type": "select-one",
+    "label": null,
+    "autocomplete": null
+   }
+  ],
+  "tables": [
+   {
+    "th": 11,
+    "caption": false,
+    "scope": 0
+   }
+  ],
+  "lists": 2,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": null
+}

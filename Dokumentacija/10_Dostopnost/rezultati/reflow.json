@@ -1,0 +1,74 @@
+[
+ {
+  "page": "domov",
+  "sw": 660,
+  "iw": 320,
+  "overflow": true
+ },
+ {
+  "page": "simulacija-porabe",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "omreznina",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "poraba-po-mesecih",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "statistika-moci",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "nalozi-podatke",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "razlaga-racuna",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "napoved",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "profil",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "o-nas",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "vodic",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ },
+ {
+  "page": "pregled-datotek",
+  "sw": 320,
+  "iw": 320,
+  "overflow": false
+ }
+]

@@ -1,0 +1,166 @@
+{
+ "url": "/auth/404",
+ "testEngine": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast-enhanced",
+   "impact": "serious",
+   "tags": [
+    "cat.color",
+    "wcag2aaa",
+    "wcag146",
+    "ACT"
+   ],
+   "help": "Elements must meet enhanced color contrast ratio thresholds",
+   "nodes": [
+    {
+     "target": "span",
+     "html": "<span class=\"flex items-center gap-2 transition-all duration-150 justify-center rounded-md px-4 py-2 text-sm\">Nazaj</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.69 (foreground color: #ffffff, background color: #635bff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 7:1"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Heading levels should only increase by one",
+   "nodes": [
+    {
+     "target": "h6",
+     "html": "<h6 class=\"text-xl text-ld\">Stran, ki jo iščete ne obstaja.</h6>",
+     "summary": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  },
+  {
+   "id": "landmark-one-main",
+   "impact": "moderate",
+   "tags": [
+    "cat.semantics",
+    "best-practice"
+   ],
+   "help": "Document should have one main landmark",
+   "nodes": [
+    {
+     "target": "html",
+     "html": "<html lang=\"en\">",
+     "summary": "Fix all of the following:\n  Document does not have a main landmark"
+    }
+   ]
+  },
+  {
+   "id": "region",
+   "impact": "moderate",
+   "tags": [
+    "cat.keyboard",
+    "best-practice",
+    "RGAAv4",
+    "RGAA-9.2.1"
+   ],
+   "help": "All page content should be contained by landmarks",
+   "nodes": [
+    {
+     "target": ".h-screen",
+     "html": "<div class=\"h-screen flex items-center justify-center bg-white dark:bg-darkgray\">",
+     "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "frame-tested",
+   "nodes": 1
+  }
+ ],
+ "passes": [
+  "aria-hidden-body",
+  "bypass",
+  "color-contrast-enhanced",
+  "color-contrast",
+  "document-title",
+  "empty-heading",
+  "frame-title-unique",
+  "frame-title",
+  "heading-order",
+  "html-has-lang",
+  "html-lang-valid",
+  "identical-links-same-purpose",
+  "image-alt",
+  "image-redundant-alt",
+  "link-name",
+  "meta-viewport-large",
+  "meta-viewport",
+  "nested-interactive",
+  "page-has-heading-one",
+  "region",
+  "target-size"
+ ],
+ "structure": {
+  "lang": "en",
+  "title": "Omrežnina +",
+  "landmarks": [
+   [
+    "header",
+    0
+   ],
+   [
+    "nav",
+    0
+   ],
+   [
+    "main",
+    0
+   ],
+   [
+    "aside",
+    0
+   ],
+   [
+    "footer",
+    0
+   ],
+   [
+    "[role=navigation]",
+    0
+   ],
+   [
+    "[role=main]",
+    0
+   ],
+   [
+    "[role=banner]",
+    0
+   ]
+  ],
+  "headings": [
+   "H1: Ups!",
+   "H6: Stran, ki jo iščete ne obstaja."
+  ],
+  "images": [
+   {
+    "src": "/assets/errorimg-BAG_oJkJ.svg",
+    "alt": "error",
+    "w": null,
+    "h": null
+   }
+  ],
+  "svgs": 0,
+  "svgsHidden": 0,
+  "buttons": [],
+  "clickableDivs": 0,
+  "links": [
+   "Nazaj -> /"
+  ],
+  "controls": [],
+  "tables": [],
+  "lists": 0,
+  "skipLink": false,
+  "ids": []
+ },
+ "keyboard": null
+}

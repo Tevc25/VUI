@@ -1,0 +1,240 @@
+{
+ "keyboard": [
+  {
+   "tag": "a",
+   "text": "",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "div",
+   "text": "PREGLED",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -128
+  },
+  {
+   "tag": "a",
+   "text": "Nadzorna plošča",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Simulacija porabe",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Omrežnina",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Poraba po mesecih",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Statistika moči",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Napoved",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Naloži podatke",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Razlaga računa",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Pregled datotek",
+   "inDrawer": true,
+   "onScreen": true,
+   "x": -108
+  },
+  {
+   "tag": "a",
+   "text": "Nadzorna plošča",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 310
+  },
+  {
+   "tag": "a",
+   "text": "Simulacija porabe",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 677
+  },
+  {
+   "tag": "a",
+   "text": "Omrežnina",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 1043
+  },
+  {
+   "tag": "a",
+   "text": "Poraba po mesecih",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 310
+  },
+  {
+   "tag": "a",
+   "text": "Statistika moči",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 677
+  },
+  {
+   "tag": "a",
+   "text": "Naloži podatke",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 1043
+  },
+  {
+   "tag": "a",
+   "text": "Razlaga računa",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 310
+  },
+  {
+   "tag": "a",
+   "text": "Napoved",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 677
+  },
+  {
+   "tag": "a",
+   "text": "Pregled datotek",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 1043
+  },
+  {
+   "tag": "a",
+   "text": "Več o nas",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 310
+  },
+  {
+   "tag": "iframe",
+   "text": "",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 1238
+  },
+  null,
+  {
+   "tag": "a",
+   "text": "",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 24
+  },
+  {
+   "tag": "div",
+   "text": "PREGLED",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 0
+  },
+  {
+   "tag": "a",
+   "text": "Nadzorna plošča",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 20
+  },
+  {
+   "tag": "a",
+   "text": "Simulacija porabe",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 20
+  },
+  {
+   "tag": "a",
+   "text": "Omrežnina",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 20
+  },
+  {
+   "tag": "a",
+   "text": "Poraba po mesecih",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 20
+  },
+  {
+   "tag": "a",
+   "text": "Statistika moči",
+   "inDrawer": false,
+   "onScreen": true,
+   "x": 20
+  }
+ ],
+ "avatarReachable": false,
+ "hiddenFocusStops": 0,
+ "textSpacing": {
+  "simulacija-porabe": [
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih",
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih"
+  ],
+  "razlaga-racuna": [
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih",
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih"
+  ],
+  "omreznina": [
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih",
+   "PREGLED\nNadzorna plošča\nPORABA IN OMREŽN",
+   "Simulacija porabe",
+   "Poraba po mesecih"
+  ]
+ },
+ "zoom200": {
+  "simulacija-porabe": false,
+  "razlaga-racuna": false
+ }
+}
